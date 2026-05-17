@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@reduxjs/toolkit": "^2.11.2",
+    "axios": "^1.16.0",
+    "bootstrap": "^5.2.3",
+    "react-hook-form": "^7.75.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.15.0",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/react-router-dom": "^5.3.3"
+  }
+}
